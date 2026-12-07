@@ -104,6 +104,3 @@ Three job types share one persistent queue (`jobs` table):
 4. Postgres + Alembic migrations, a separate worker process, and structured logging/metrics for the queue.
 5. HttpOnly-cookie sessions with CSRF protection, rate limiting, audit log.
 6. Frontend in React + TypeScript with Playwright end-to-end tests; CI (GitHub Actions) running pytest and linting.
-
-## Demo walkthrough (for the screen recording)
-1. Run the app + `python scripts/seed.py`; sign in as Asha. 2. Show the project board, drag a story between columns. 3. Open a story: add a task assigned to Ben; mark tasks done and watch the story auto-complete. 4. Sign in as Ben (another window): the **Notifications** badge appears (async). 5. Generate a report and show it moving from *queued* to *done*. 6. Restart with `NOTIFY_FAIL_RATE=0.9`, assign tasks, and show retries/dead jobs in **Background jobs**, then retry one. 7. Show `/docs` and run `pytest`.
