@@ -95,10 +95,7 @@ Three job types share one persistent queue (`jobs` table):
 * Optional `TEAM_INVITE_CODE` stops strangers registering on a deployed instance.
 * **Known gaps:** token is kept in `localStorage` (an HttpOnly cookie + CSRF protection is safer); no login rate limiting or account lockout; no HTTPS (terminate TLS at a reverse proxy); no per-project permissions; `/jobs` is visible to all team members.
 
-## AI usage
-> ⚠️ *Replace this with your own honest account before submitting.* 
 
-I used Claude (Anthropic) as a pair-programming assistant to scaffold the project from the assignment brief: it generated the initial FastAPI backend, job-queue design, tests, frontend and docs. I then reviewed the code, ran the test suite and the app, and checked the design decisions above (e.g., a bug where the DB commit ran after the HTTP response was sent was found by smoke-testing and fixed). Write here what *you* changed, tested and learned.
 
 ## What I'd build next
 1. Per-project membership and roles; story/task comments and an activity log.
